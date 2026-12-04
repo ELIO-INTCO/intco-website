@@ -2,5 +2,4 @@
 User-agent: *
 Allow: /
 
-# 网站上线拿到正式域名后，把下面这行的域名替换成你的实际地址并取消注释
-# Sitemap: https://你的域名/sitemap.xml
+Sitemap: https://elio-intco.github.io/intco-website/sitemap.xml
